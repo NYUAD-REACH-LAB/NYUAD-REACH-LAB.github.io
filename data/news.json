@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-03",
+      "kind": "talk",
+      "text": "Fares J. Abu-Dakka gave the invited talk “Robot Learning” at CoRAL 2026, the Workshop on Control, Robotics, Autonomy and Learning, at IISc Bengaluru.",
+      "link": {"label": "Workshop website", "url": "https://coralworkshop.github.io/"}
+    },
+    {
       "date": "2026-09",
       "kind": "people",
       "text": "Narayana Reddy Marthala joined the lab as a PhD student."
