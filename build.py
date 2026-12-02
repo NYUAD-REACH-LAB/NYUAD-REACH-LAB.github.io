@@ -70,8 +70,9 @@ def load(name: str):
 # BibTeX: written from the publication records only. Nothing is added that the record does not say.
 # ----------------------------------------------------------------------------
 
-# Family names of more than one word; every other author is "Given Names Family" with a one-word family.
-BIB_FAMILY = {"A. Del Prete": "Del Prete", "M. Dalle Vedove": "Dalle Vedove", "R. I. Cabral Muchacho": "Cabral Muchacho"}
+# Family names of more than one word, whatever form the given names take ("M." or "Matteo"); every other
+# author is "Given Names Family" with a one-word family.
+BIB_FAMILY = ("Del Prete", "Dalle Vedove", "Cabral Muchacho")
 
 
 def bib_text(text: str) -> str:
@@ -83,7 +84,7 @@ def bib_text(text: str) -> str:
 
 
 def bib_author(literal: str) -> str:
-    family = BIB_FAMILY.get(literal) or literal.split()[-1]
+    family = next((name for name in BIB_FAMILY if literal == name or literal.endswith(" " + name)), literal.split()[-1])
     given = literal[: len(literal) - len(family)].strip()
     return f"{family}, {given}" if given else family
 

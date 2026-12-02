@@ -126,7 +126,7 @@ edit here). Items issued in or after `site.json` → `publications.from_year` ar
 The publications page gives every entry a "Copy BibTeX" button. The BibTeX is written by `build.py`
 from the record alone (`display-venue` supplies journal or booktitle, volume, number and pages; DOI and
 arXiv links supply `doi` and `eprint`); a field the record does not hold is left out, never guessed.
-Authors are "Given Family" with a one-word family, except those listed in `BIB_FAMILY` in `build.py`.
+Authors are "Given Family" with a one-word family, except the family names of more than one word listed in `BIB_FAMILY` in `build.py`.
 
 ### `conference-addresses.json`
 `{"<booktitle>": {"<year>": "City, Country"}}`: the BibTeX `address` of each conference, looked up by the
