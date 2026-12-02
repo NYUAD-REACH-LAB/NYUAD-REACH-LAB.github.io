@@ -1923,6 +1923,45 @@
     "archive_location": "2606.24472"
   },
   {
+    "id": "2026-robot-learning-on-discrete-surfaces",
+    "type": "article",
+    "title": "Robot Learning on Discrete Surfaces: Theory and Applications",
+    "author": [
+      {
+        "literal": "Matteo Dalle Vedove"
+      },
+      {
+        "literal": "Fares J. Abu-Dakka"
+      },
+      {
+        "literal": "Luigi Palopoli"
+      },
+      {
+        "literal": "Daniele Fontanelli"
+      },
+      {
+        "literal": "Matteo Saveriano"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "status": "preprint",
+    "display-venue": "arXiv preprint — not yet peer-reviewed",
+    "links": [
+      {
+        "label": "arXiv",
+        "URL": "https://arxiv.org/abs/2610.01910"
+      }
+    ],
+    "archive": "arXiv",
+    "archive_location": "2610.01910"
+  },
+  {
     "id": "2025-snmode",
     "type": "article",
     "title": "Stable Robot Motions on Manifolds: Learning Lyapunov-Constrained Neural Manifold ODEs",

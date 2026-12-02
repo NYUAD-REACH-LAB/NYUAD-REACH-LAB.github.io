@@ -80,13 +80,12 @@
       "topic": "The research covers contact control for space robots. The robots studied are dual-arm and free-floating."
     },
     {
-      "id": "aman-sunesh",
-      "name": "Aman Sunesh",
+      "id": "changju-song",
+      "name": "Changju Song",
       "group": "undergrad",
       "since": 2026,
-      "fields": [],
-      "links": {"linkedin": "https://www.linkedin.com/in/aman-sunesh/"},
-      "topic": "The research is on robot manipulation with a collaborative arm. It covers object retrieval and handover."
+      "fields": [6, 2],
+      "topic": "The research is on model predictive control guided by free energy, developed in simulation. It builds on learning from demonstration and on belief estimation with an extended Kalman filter."
     }
   ],
   "alumni": [
@@ -94,6 +93,12 @@
       "id": "costanza-armanini",
       "name": "Costanza Armanini",
       "group": "postdoc",
+      "until": 2026
+    },
+    {
+      "id": "aman-sunesh",
+      "name": "Aman Sunesh",
+      "group": "undergrad",
       "until": 2026
     }
   ]
