@@ -1142,12 +1142,12 @@ def page_publications(site: Site) -> str:
     s = site.site
     from_year = s["publications"]["from_year"]
     groups = []
-    preprints = [r for r in site.publications if r["status"] == "preprint"]
-    if preprints:
-        groups.append(("preprints", "Preprints", preprints))
     published = [r for r in site.publications if r["status"] == "published"]
     for year in sorted({r["year"] for r in published}, reverse=True):
         groups.append((f"y{year}", str(year), [r for r in published if r["year"] == year]))
+    preprints = [r for r in site.publications if r["status"] == "preprint"]
+    if preprints:
+        groups.append(("preprints", "Preprints", preprints))
     sections = "".join(
         f'<section class="pub-year" data-year-group aria-labelledby="{gid}"><h2 id="{gid}">{e(label)}</h2>'
         f'<ol class="pub-list">{"".join(pub_item(site, page, r, bib=True) for r in recs)}</ol></section>'
@@ -1162,7 +1162,7 @@ def page_publications(site: Site) -> str:
                    f'<div class="filter-options">{"".join(options)}</div></fieldset>'
                    f'<p class="filter-count" data-pub-count aria-live="polite">{total} publications</p></form>')
     earlier = a(s["publications"]["earlier_work_url"], f"{e(s['pi']['name'])}’s publication list", external=True)
-    lede = (f"Publications since {from_year}, when {e(s['pi']['name'])} joined {e(s['affiliation'])}, newest first. "
+    lede = (f"Publications since {from_year}, when {e(s['pi']['name'])} joined {e(s['affiliation'])}, newest first, then preprints. "
             f"Earlier work is on {earlier}.")
     content = page_head("Publications", "Publications", lede) + f'<div class="wrap">{filter_html}{sections}</div>'
     return layout(site, page, f"Publications · {s['name']}",
