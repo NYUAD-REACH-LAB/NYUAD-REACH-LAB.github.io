@@ -162,7 +162,7 @@ uppercase, tracked `+0.12em`, and always sit directly above a heading.
 | **Field tile** | Artwork thumbnail, title, the one-sentence summary; the whole tile is the link. |
 | **Field row** (research index) | Framed artwork, field name, summary, counts of people and publications. |
 | **Chip** | Pill link to a research field; small variant on people and publications. |
-| **News item** | Mono date column (day precision when known, else month or year), kind tag (`paper`, `talk`, `people`, `lab` outlined in accent; `award` filled), one sentence, optional DOI/arXiv link that opens in a new tab. |
+| **News item** | Mono date column (day precision when known, else month or year), kind tag (`paper`, `talk`, `people`, `lab` outlined in accent; `award` filled), one sentence, optional DOI/arXiv link. |
 | **Publication** | Serif title, italic venue, authors with the PI in bold, link badges (mono), field chips. `data-fields` carries field numbers for the filter. Preprints carry a "Preprint" label. On the publications page a "Copy BibTeX" button (added by JavaScript, so absent without it) copies the entry's BibTeX from a hidden `<pre data-bib>`. |
 | **Publication filter** | Radio pills per field with counts, and a live count. Hidden until JavaScript runs; the full list, grouped by year, reads without it. |
 | **Person card** | Photo (or monogram) at 12rem square, name, role · since year (mono), one-line topic, the member's bio, field chips; the text runs to the right of the photo and continues below it; on phones the photo sits above the text. |
@@ -173,7 +173,9 @@ uppercase, tracked `+0.12em`, and always sit directly above a heading.
 | **Footer** | Logo, full name and affiliation, email, lab GitHub, PI site, page links, year. |
 
 Interaction: links thicken their underline on hover, focus is a 3 px accent outline everywhere, and
-the skip link is the first focusable element on every page.
+the skip link is the first focusable element on every page. Every link to another site opens in a
+new tab and says so to screen readers with visually hidden text, "(opens in a new tab)"; the leak
+test fails on one that does not.
 
 ---
 

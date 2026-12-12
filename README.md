@@ -156,6 +156,8 @@ every built `.html`, `.css` and `.js` file for:
   amounts, and a fixed list of words (see `WORDS` in `build.py`);
 - structure: a title, a meta description and exactly one h1 on every page; alt text on every image
   and a label or `aria-hidden` on every SVG; every internal link resolves; no path starts with `/`;
+  every link to another site opens in a new tab (`target="_blank"`, `rel="noopener"`) and says so to
+  screen readers;
   no page over 300 KB with its CSS and JavaScript;
 - consistency: every current member is an active record, every alumnus an alumni or departed record.
 

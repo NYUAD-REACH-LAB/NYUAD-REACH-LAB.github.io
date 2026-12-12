@@ -256,15 +256,17 @@ def render(template: str, **ctx) -> str:
 e = html.escape
 
 
-def a(href: str | None, label: str, cls: str = "", external: bool = False, new_tab: bool = False) -> str:
+NEW_TAB_HINT = '<span class="visually-hidden"> (opens in a new tab)</span>'
+
+
+def a(href: str | None, label: str, cls: str = "", external: bool = False) -> str:
+    """A link. An external one opens in a new tab and says so to screen readers."""
     c = f' class="{cls}"' if cls else ""
     if href is None:
         return f"<span{c}>{label}</span>"
-    target = ' target="_blank"' if new_tab else ""
-    rel = ' rel="noopener"' if external or new_tab else ""
-    if new_tab:
-        label += '<span class="visually-hidden"> (opens in a new tab)</span>'
-    return f'<a{c} href="{e(href, quote=True)}"{target}{rel}>{label}</a>'
+    if external:
+        return f'<a{c} href="{e(href, quote=True)}" target="_blank" rel="noopener">{label}{NEW_TAB_HINT}</a>'
+    return f'<a{c} href="{e(href, quote=True)}">{label}</a>'
 
 
 # ----------------------------------------------------------------------------
@@ -854,7 +856,7 @@ def news_list(items) -> str:
         iso, label = news_date(it["date"])
         link = ""
         if it.get("link"):
-            link = " " + a(it["link"]["url"], e(it["link"]["label"]), "inline-link", external=True, new_tab=True)
+            link = " " + a(it["link"]["url"], e(it["link"]["label"]), "inline-link", external=True)
         out.append(f'<li class="news-item"><time class="news-date" datetime="{iso}">{label}</time>'
                    f'<p class="news-text"><span class="kind kind-{e(it["kind"])}">{e(it["kind"])}</span> {e(it["text"])}{link}</p></li>')
     return '<ol class="news-list">' + "".join(out) + "</ol>"
@@ -1249,7 +1251,7 @@ def map_embed(map_url: str, embed_url: str) -> str:
             f'referrerpolicy="no-referrer" tabindex="-1" aria-hidden="true"></iframe>'
             f'<a class="map-embed-link" href="{u}" target="_blank" rel="noopener" '
             f'aria-label="Open the NYU Abu Dhabi map in Google Maps (opens in a new tab)"></a></div>'
-            f'<p class="map-caption">{a(map_url, "Open in Google Maps", external=True).replace("<a ", "<a target=\"_blank\" ", 1)}</p>')
+            f'<p class="map-caption">{a(map_url, "Open in Google Maps", external=True)}</p>')
 
 
 def page_contact(site: Site) -> str:
@@ -1461,6 +1463,8 @@ class Scan(HTMLParser):
         self.ids: set[str] = set()
         self.text: list[str] = []
         self.svg_title_depth = 0
+        self.outside_link: str | None = None
+        self.says_new_tab = False
 
     def handle_starttag(self, tag, attrs):
         at = dict(attrs)
@@ -1478,6 +1482,11 @@ class Scan(HTMLParser):
             self.h1 += 1
         if tag == "img" and not (at.get("alt") or "").strip():
             self.problems.append(f"img without alt text: {at.get('src')}")
+        if tag == "a" and re.match(r"https?://", at.get("href") or ""):
+            if at.get("target") != "_blank" or "noopener" not in (at.get("rel") or "").split():
+                self.problems.append(f"link to another site does not open in a new tab: {at['href']}")
+            self.outside_link = at["href"]
+            self.says_new_tab = "new tab" in (at.get("aria-label") or "")
         for key in ("href", "src"):
             if key in at and at[key] is not None:
                 self.urls.append(at[key])
@@ -1490,10 +1499,16 @@ class Scan(HTMLParser):
             self.in_title = False
         if tag == "svg":
             self.svg_title_depth -= 1
+        if tag == "a" and self.outside_link:
+            if not self.says_new_tab:
+                self.problems.append(f"link to another site does not tell screen readers it opens a new tab: {self.outside_link}")
+            self.outside_link = None
 
     def handle_data(self, data):
         if self.in_title:
             self.title += data
+        if self.outside_link and "new tab" in data:
+            self.says_new_tab = True
         self.text.append(data)
 
 
