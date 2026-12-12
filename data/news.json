@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-09",
+      "kind": "paper",
+      "text": "“Formal Methods for Robotic Manipulation: A Survey” was accepted in IEEE Access.",
+      "link": {"label": "HAL", "url": "https://hal.science/hal-05533865v1"}
+    },
+    {
       "date": "2026-12-03",
       "kind": "talk",
       "text": "Fares J. Abu-Dakka was invited to give the talk “Robot Learning” at CoRAL 2026, the Workshop on Control, Robotics, Autonomy and Learning, at IISc Bengaluru.",

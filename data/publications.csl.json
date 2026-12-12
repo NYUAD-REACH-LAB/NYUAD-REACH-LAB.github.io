@@ -1821,8 +1821,8 @@
         ]
       ]
     },
-    "status": "preprint",
-    "display-venue": "HAL preprint \u2014 not yet peer-reviewed",
+    "status": "published",
+    "display-venue": "IEEE Access",
     "links": [
       {
         "label": "HAL",
