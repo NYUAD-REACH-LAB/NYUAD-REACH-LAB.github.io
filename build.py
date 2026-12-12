@@ -256,12 +256,15 @@ def render(template: str, **ctx) -> str:
 e = html.escape
 
 
-def a(href: str | None, label: str, cls: str = "", external: bool = False) -> str:
+def a(href: str | None, label: str, cls: str = "", external: bool = False, new_tab: bool = False) -> str:
     c = f' class="{cls}"' if cls else ""
     if href is None:
         return f"<span{c}>{label}</span>"
-    rel = ' rel="noopener"' if external else ""
-    return f'<a{c} href="{e(href, quote=True)}"{rel}>{label}</a>'
+    target = ' target="_blank"' if new_tab else ""
+    rel = ' rel="noopener"' if external or new_tab else ""
+    if new_tab:
+        label += '<span class="visually-hidden"> (opens in a new tab)</span>'
+    return f'<a{c} href="{e(href, quote=True)}"{target}{rel}>{label}</a>'
 
 
 # ----------------------------------------------------------------------------
@@ -851,7 +854,7 @@ def news_list(items) -> str:
         iso, label = news_date(it["date"])
         link = ""
         if it.get("link"):
-            link = " " + a(it["link"]["url"], e(it["link"]["label"]), "inline-link", external=True)
+            link = " " + a(it["link"]["url"], e(it["link"]["label"]), "inline-link", external=True, new_tab=True)
         out.append(f'<li class="news-item"><time class="news-date" datetime="{iso}">{label}</time>'
                    f'<p class="news-text"><span class="kind kind-{e(it["kind"])}">{e(it["kind"])}</span> {e(it["text"])}{link}</p></li>')
     return '<ol class="news-list">' + "".join(out) + "</ol>"
