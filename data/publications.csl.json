@@ -2002,5 +2002,151 @@
     ],
     "archive": "arXiv",
     "archive_location": "2510.05707"
+  },
+  {
+    "id": "2026-arxiv-2612-26157",
+    "type": "article",
+    "title": "LLM²RBTP: Verified Multi-Robot Behavior Tree Planning and Runtime Adaptation",
+    "author": [
+      {"literal": "Yevgeniy Dikun"},
+      {"literal": "Aditya Narendra"},
+      {"literal": "Rawda Alsamahi"},
+      {"literal": "Ramy Kachwaa"},
+      {"literal": "Fares J. Abu-Dakka"},
+      {"literal": "Abdalla Swikir"}
+    ],
+    "issued": {"date-parts": [[2026, 12, 16]]},
+    "status": "preprint",
+    "display-venue": "arXiv preprint — not yet peer-reviewed",
+    "links": [{"label": "arXiv", "URL": "https://arxiv.org/abs/2612.26157"}],
+    "archive": "arXiv",
+    "archive_location": "2612.26157"
+  },
+  {
+    "id": "2026-arxiv-2612-21715",
+    "type": "article",
+    "title": "SHARK: Shape- and History-Aware Reduced-Order Kinematics with Residual Transport for a Spiral Continuum Robot",
+    "author": [
+      {"literal": "Saood Ahmad"},
+      {"literal": "Ke Wu"},
+      {"literal": "Fares J. Abu-Dakka"},
+      {"literal": "Abdalla Swikir"}
+    ],
+    "issued": {"date-parts": [[2026, 12, 14]]},
+    "status": "preprint",
+    "display-venue": "arXiv preprint — not yet peer-reviewed",
+    "links": [{"label": "arXiv", "URL": "https://arxiv.org/abs/2612.21715"}],
+    "archive": "arXiv",
+    "archive_location": "2612.21715"
+  },
+  {
+    "id": "2026-arxiv-2612-17623",
+    "type": "article",
+    "title": "A Common Language for Robot Task Comparison: Similarity Metrics Built on Timed Automata",
+    "author": [
+      {"literal": "Aditya Narendra"},
+      {"literal": "Grik Tadevosyan"},
+      {"literal": "Hugo Tadashi Kussaba"},
+      {"literal": "Matteo Saveriano"},
+      {"literal": "Fares J. Abu-Dakka"},
+      {"literal": "Abdalla Swikir"}
+    ],
+    "issued": {"date-parts": [[2026, 12, 10]]},
+    "status": "preprint",
+    "display-venue": "arXiv preprint — not yet peer-reviewed",
+    "links": [{"label": "arXiv", "URL": "https://arxiv.org/abs/2612.17623"}],
+    "archive": "arXiv",
+    "archive_location": "2612.17623"
+  },
+  {
+    "id": "2026-arxiv-2612-16229",
+    "type": "article",
+    "title": "YOMO: You Only Move Once - Grasping While Moving",
+    "author": [
+      {"literal": "Ramy Kachwaa"},
+      {"literal": "Ibrahim Alsarraj"},
+      {"literal": "Yuhao Zephyrwang"},
+      {"literal": "Fares J. Abu-Dakka"},
+      {"literal": "Ke Wu"},
+      {"literal": "Abdalla Swikir"}
+    ],
+    "issued": {"date-parts": [[2026, 12, 10]]},
+    "status": "preprint",
+    "display-venue": "arXiv preprint — not yet peer-reviewed",
+    "links": [{"label": "arXiv", "URL": "https://arxiv.org/abs/2612.16229"}],
+    "archive": "arXiv",
+    "archive_location": "2612.16229"
+  },
+  {
+    "id": "2026-arxiv-2612-14616",
+    "type": "article",
+    "title": "Unified Grasp Planning: Feasibility-Aware Refinement for Dexterous Grasping",
+    "author": [
+      {"literal": "Swapnil Mane"},
+      {"literal": "Malak Mansour"},
+      {"literal": "Ashok Kumar"},
+      {"literal": "Aditya Narendra"},
+      {"literal": "Fares J. Abu-Dakka"},
+      {"literal": "Cesare Stefanini"},
+      {"literal": "Abdeldjallil Naceri"},
+      {"literal": "Abdalla Swikir"}
+    ],
+    "issued": {"date-parts": [[2026, 12, 9]]},
+    "status": "preprint",
+    "display-venue": "arXiv preprint — not yet peer-reviewed",
+    "links": [{"label": "arXiv", "URL": "https://arxiv.org/abs/2612.14616"}],
+    "archive": "arXiv",
+    "archive_location": "2612.14616"
+  },
+  {
+    "id": "2026-arxiv-2612-14562",
+    "type": "article",
+    "title": "ESIMoF: Embodied Safety-Informed Motion Filtering for Robot Manipulators",
+    "author": [
+      {"literal": "Ashok Kumar"},
+      {"literal": "Salamah Almazrouei"},
+      {"literal": "Hugo T. M. Kussaba"},
+      {"literal": "Fares J. Abu-Dakka"},
+      {"literal": "Abdalla Swikir"}
+    ],
+    "issued": {"date-parts": [[2026, 12, 9]]},
+    "status": "preprint",
+    "display-venue": "arXiv preprint — not yet peer-reviewed",
+    "links": [{"label": "arXiv", "URL": "https://arxiv.org/abs/2612.14562"}],
+    "archive": "arXiv",
+    "archive_location": "2612.14562"
+  },
+  {
+    "id": "2026-arxiv-2611-30667",
+    "type": "article",
+    "title": "LLM-Guided Compositional Continual Learning for Robot Manipulation with Gated Low-Rank Experts",
+    "author": [
+      {"literal": "Nilay Kushawaha"},
+      {"literal": "Abdalla Swikir"},
+      {"literal": "Fares J. Abu-Dakka"}
+    ],
+    "issued": {"date-parts": [[2026, 11, 23]]},
+    "status": "preprint",
+    "display-venue": "arXiv preprint — not yet peer-reviewed",
+    "links": [{"label": "arXiv", "URL": "https://arxiv.org/abs/2611.30667"}],
+    "archive": "arXiv",
+    "archive_location": "2611.30667"
+  },
+  {
+    "id": "2026-arxiv-2611-26031",
+    "type": "article",
+    "title": "Close&Safe: Maximal Task Preservation for Redundant Manipulators via C-Space Boundary Detour",
+    "author": [
+      {"literal": "Abhigyan Singh"},
+      {"literal": "Manthan Goyal"},
+      {"literal": "Fares J. Abu-Dakka"},
+      {"literal": "Ravi Prakash"}
+    ],
+    "issued": {"date-parts": [[2026, 11, 19]]},
+    "status": "preprint",
+    "display-venue": "arXiv preprint — not yet peer-reviewed",
+    "links": [{"label": "arXiv", "URL": "https://arxiv.org/abs/2611.26031"}],
+    "archive": "arXiv",
+    "archive_location": "2611.26031"
   }
 ]
