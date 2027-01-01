@@ -1827,6 +1827,10 @@
       {
         "label": "HAL",
         "URL": "https://hal.science/hal-05533865v1"
+      },
+      {
+        "label": "DOI",
+        "URL": "https://doi.org/10.1109/ACCESS.2026.3765085"
       }
     ],
     "archive": "HAL",
@@ -2148,5 +2152,24 @@
     "links": [{"label": "arXiv", "URL": "https://arxiv.org/abs/2611.26031"}],
     "archive": "arXiv",
     "archive_location": "2611.26031"
+  },
+  {
+    "id": "2026-arxiv-2612-28667",
+    "type": "article",
+    "title": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
+    "author": [
+      {"literal": "Nilay Kushawaha"},
+      {"literal": "Carlo Alessi"},
+      {"literal": "Satvik Sharma"},
+      {"literal": "Lorenzo Natale"},
+      {"literal": "Egidio Falotico"},
+      {"literal": "Fares J. Abu-Dakka"}
+    ],
+    "issued": {"date-parts": [[2026, 12, 17]]},
+    "status": "preprint",
+    "display-venue": "arXiv preprint — not yet peer-reviewed",
+    "links": [{"label": "arXiv", "URL": "https://arxiv.org/abs/2612.28667"}],
+    "archive": "arXiv",
+    "archive_location": "2612.28667"
   }
 ]

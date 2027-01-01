@@ -4,7 +4,7 @@
       "date": "2026-12-09",
       "kind": "paper",
       "text": "“Formal Methods for Robotic Manipulation: A Survey” was accepted in IEEE Access.",
-      "link": {"label": "HAL", "url": "https://hal.science/hal-05533865v1"}
+      "link": {"label": "DOI", "url": "https://doi.org/10.1109/ACCESS.2026.3765085"}
     },
     {
       "date": "2026-12-03",
@@ -68,6 +68,11 @@
       "text": "“Escaping the Trap: Benchmarking Swarm Gradient-Following in Geometrically Constrained Environments” was accepted as a short paper at ANTS 2026, the International Conference on Swarm Intelligence."
     },
     {
+      "date": "2026-01-07",
+      "kind": "talk",
+      "text": "Fares J. Abu-Dakka was invited to give the talk “Learning Safe and Stable Robot Skills on Riemannian Manifolds: From Theory to Real-World Applications” at the 2026 CAIR Symposium in AI & Robotics, NYU Abu Dhabi."
+    },
+    {
       "date": "2025-12-17",
       "kind": "paper",
       "text": "“Safe and Stable Neural Network Dynamical Systems for Robot Motion Planning” was accepted in IEEE Robotics and Automation Letters.",
@@ -87,7 +92,7 @@
     {
       "date": "2025",
       "kind": "talk",
-      "text": "Fares J. Abu-Dakka gave the talk “Empowering Communities with Cognitive Robots” at the UAE Pavilion, Expo 2025 Osaka."
+      "text": "Fares J. Abu-Dakka gave the talk “Empowering Communities through Cognitive Robotics” at the UAE Pavilion, Expo 2025 Osaka."
     },
     {
       "date": "2025-01-27",
